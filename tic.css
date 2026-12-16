@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding:0;
+}
+/*vh=>Viewport Height*/
+/*display=>how HTML element is displayed on a webpage./To control the layout of elements.*/
+/*display values*/
+/*flex=>Creates a flexible layout.*/
+/*none=>Hides the element.*/
+/*flex-wrap=> property determines whether flex items stay on one line or move to the next line when there is insufficient space.*/
+/*wrap=>Moves items to the next line when needed.*/
+/*justify-content=>property controls the alignment and distribution of items along the main axis of a flex container.*/
+/*gap => btw the boxes*/
+/*vmin → Minimum of width and height*/
+/*flex-direction=> property in CSS is used to specify the direction in which flex items are arranged inside a flex container.*/
+
+body{
+    background-color: #548687;
+    text-align: center;
+}
+.container{
+    height: 70vh;
+    display: flex;/*display in a line*/
+    /*flex-wrap: wrap; no changed /*move to next line if have no space*/
+    justify-content: center;/*centerised div */
+    align-items: center;/*text*/
+    /*gap: 1.5vmin;/*gap btw btn*/
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;/*display in a line*/
+    flex-wrap: wrap;/*move to next line if have no space*/
+    justify-content: center;/*centerised div */
+    align-items: center;/*text*/
+    gap: 1.5vmin;/*gap btw btn*/
+   
+}
+.box{
+    height: 18vmin;
+    width : 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    font-size: 8vmin;
+    color: #b0413e;
+    background-color: #ffffff9e;
+}
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color:#191913 ;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+}
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color:#191913 ;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+
+}
+#msg{
+   color: aliceblue;
+   font-size: 3vmin;
+}
+.msg-container{
+    height: 100vmin;
+    display: flex;/*display in a line*/
+    
+    justify-content: center;/*centerised div */
+    align-items: center;/*text*/
+    flex-direction: column;
+    gap: 2vmin;/*gap btw btn*/
+}
+.hide{
+    display: none;
+}
